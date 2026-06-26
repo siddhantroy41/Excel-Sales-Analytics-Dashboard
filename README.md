@@ -1,5 +1,3 @@
-# Excel-Sales-Analytics-Dashboard
-Interactive Excel dashboard for sales performance analysis
 # 📊 Excel Sales Analytics Dashboard
 
 An interactive, end-to-end Excel dashboard built to analyse call centre performance data, track KPIs, and surface actionable business insights from raw transactional records.
@@ -72,7 +70,21 @@ The raw dataset contains call centre interaction data with the following fields:
 ---
 
 ## 📁 Project Structure
+Excel-Sales-Analytics-Dashboard/
 
+│
+
+├── Excel-Sales-Analytics-Dashboard.xlsx   # Main workbook
+
+│   ├── Data Sheet       # Raw call centre data (cleaned)
+
+│   ├── PIVOT Sheet      # All PivotTables powering the dashboard
+
+│   └── Call Centre Report Sheet   # Final interactive dashboard
+
+│
+
+└── README.md
 ---
 
 ## 💡 Insights Uncovered
